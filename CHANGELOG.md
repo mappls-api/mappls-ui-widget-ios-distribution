@@ -1,5 +1,12 @@
 # Changes to the MapplsUIWidgets SDK for iOS
 
+## 2.0.3 - 15 Oct, 2026
+
+### Changed
+- Updated dependencies: `MapplsAPICore` 2.1.6, `MapplsAPIKit` 3.0.10 and `MapplsMap` 7.0.1.
+- The `MapplsAPIKit` dependency now resolves to any compatible 3.x release (3.0.9 or later) instead of an exact version.
+- The minimum iOS deployment target of the SDK remains 13.0.
+
 ## 2.0.2 - 15 Oct, 2026
 
 ### Added
